@@ -12,3 +12,10 @@ We have some pretty cool things.
 
 ## 2b Deliverables
 * [Final Project Proposal](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/2b/FinalProjectSpecPitch.pdf)
+
+## 2c Deliverables
+* [Database ER Diagram]
+* [Database Schema]
+* Estimation of Database Size:
+* Initial database size (approximate number of records) 
+* Types and average number of searches 
