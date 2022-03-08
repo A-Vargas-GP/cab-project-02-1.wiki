@@ -8,7 +8,7 @@ We have some pretty cool things.
 
 ## 2a Deliverables
 * [Project Proposal](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/2a/Project%20Pitch%20Presentation.pdf)
-* [Original Project Presentation (out of date)](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/2a/Project%20Pitch%20Presentation.pdf)
+* [Original Project Presentation](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/2a/Project%20Pitch%20Presentation.pdf)
 
 ## 2b Deliverables
 * [Final Project Proposal](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/2b/FinalProjectSpecPitch.pdf)
@@ -16,6 +16,6 @@ We have some pretty cool things.
 ## 3 Deliverables
 * [Database ER Diagram](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/databasediagram.png)
 * [Database Schema](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/databaseschema.png)
-* Estimation of Database Size:
-* Initial database size (approximate number of records) 
-* Types and average number of searches 
+* **Estimation of Database Size:**
+*   **Initial database size (approximate number of records):** 1,430 rows if allow for just monthly comparisons, 43,434 if we allow for daily comparisons
+*   **Types and average number of searches: Select operations** with join operations to combine ENERGY_SOURCE with the energy types. 2-4 searches per user is estimated
