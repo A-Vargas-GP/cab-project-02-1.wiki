@@ -14,8 +14,8 @@ We have some pretty cool things.
 * [Final Project Proposal](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/2b/FinalProjectSpecPitch.pdf)
 
 ## 3 Deliverables
-* [Database ER Diagram]()
-* [Database Schema]()
+* [Database ER Diagram](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/databasediagram.png)
+* [Database Schema](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/databaseschema.png)
 * Estimation of Database Size:
 * Initial database size (approximate number of records) 
 * Types and average number of searches 
