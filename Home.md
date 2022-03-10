@@ -16,6 +16,8 @@ We have some pretty cool things.
 ## 3 Deliverables
 * [Database ER Diagram](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/databasediagram.png)
 * [Database Schema](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/databaseschema.png)
+* [Midterm Project Report](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/Stage%20III%20-%20Midterm%20Project%20Report.pdf)
+* [Midterm Slides](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/Stage%20III%20%E2%80%93%20Elaboration_%20Database%20Model_Presentation.pdf)
 * **Estimation of Database Size:**
 *   **Initial database size (approximate number of records):** 1,430 rows if allow for just monthly comparisons, 43,434 if we allow for daily comparisons
 *   **Types and average number of searches:** Select operations with join operations to combine ENERGY_SOURCE with the energy types. 2-4 searches per user is estimated
