@@ -19,5 +19,13 @@ We have some pretty cool things.
 * [Midterm Project Report](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/Midterm%20Project%20Report.pdf)
 * [Midterm Slides](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/ESPAStageIII%E2%80%93Elaboration_Database%20Model.pdf)
 * **Estimation of Database Size:**
-*   **Initial database size (approximate number of records):** 1,430 rows if allow for just monthly comparisons, 43,434 if we allow for daily comparisons
+*   **Initial database size (approximate number of records):** 1,430 rows if allow for just monthly comparisons, 4.3 million rows if we allow for 15-minute interval comparisons
 *   **Types and average number of searches:** Select operations with join operations to combine ENERGY_SOURCE with the energy types. 2-4 searches per user is estimated
+
+## 4 Deliverables
+* [Step 1a: Updated Database ER Diagram](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/ER%20Diagram.png)
+* [Step 1b: Updated Database Schema](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/Relation%20Schema.png)
+* [Step 2: BCNF Tables](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/BCNF%20Tables.png)
+* [Step 2: BCNF Table Explanation](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/Step2BCNF.pdf)
+* [Step 3: Views for Database](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/Step%203-VirtualTables.pdf)
+* [Step 4: Complete list of SQL Queries](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/Step4-SQL_Queries.pdf)
