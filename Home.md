@@ -31,10 +31,10 @@ We have some pretty cool things.
 * [Step 4: Complete list of SQL Queries](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/Step4-SQL_Queries.pdf)
 
 ## 5a Deliverables
-* [SQL DDL Commands] (https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/DDL-Commands)
-* [Scripts] (https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/Scripts)
-* [CSV Data Files] (https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/CSV-Files)
-* [SQL DML Commands] (https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/DML-Commands)
+* [SQL DDL Commands](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/DDL-Commands)
+* [Scripts](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/Scripts)
+* [CSV Data Files](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/CSV-Files)
+* [SQL DML Commands](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/DML-Commands)
 
-##5b Deliverables
+## 5b Deliverables
 * [Pending...]
