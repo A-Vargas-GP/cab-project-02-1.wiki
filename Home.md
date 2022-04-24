@@ -1,4 +1,4 @@
-Welcome to the cab-project-02-1 wiki! This is the wiki for the ___ app
+Welcome to the cab-project-02-1 wiki! This is the wiki for the Energy Supply Project Analysis app
 
 This is an application that is focused on the energy supply distribution at TCNJ. We allow our users to view the difference in usage between Natural Gas/Fuel oil and the Electric grid. We are able to present the user with an energy efficiency analysis to help them determine if TCNJ is utilizing the energy effectively in terms of costs compared to how much of it we use and we present the fluctuation of energy usage by the season. This allows the user to see both the energy efficiency and energy reliability of the energy sources we use at TCNJ
 
@@ -29,3 +29,12 @@ We have some pretty cool things.
 * [Step 2: BCNF Table Explanation](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/Step2BCNF.pdf)
 * [Step 3: Views for Database](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/Step%203-VirtualTables.pdf)
 * [Step 4: Complete list of SQL Queries](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/Step4-SQL_Queries.pdf)
+
+## 5a Deliverables
+* [SQL DDL Commands] (https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/DDL-Commands)
+* [Scripts] (https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/Scripts)
+* [CSV Data Files] (https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/CSV-Files)
+* [SQL DML Commands] (https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/DML-Commands)
+
+##5b Deliverables
+* [Pending...]
