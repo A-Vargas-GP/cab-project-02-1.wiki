@@ -1,6 +1,6 @@
 Welcome to the cab-project-02-1 wiki! This is the wiki for the Energy Supply Project Analysis app
 
-This is an application that is focused on the energy supply distribution at TCNJ. We allow our users to view the difference in usage between Natural Gas/Fuel oil and the Electric grid. We are able to present the user with an energy efficiency analysis to help them determine if TCNJ is utilizing the energy effectively in terms of costs compared to how much of it we use and we present the fluctuation of energy usage by the season. This allows the user to see both the energy efficiency and energy reliability of the energy sources we use at TCNJ
+This is an application that is focused on the energy supply distribution at TCNJ. We allow our users to view the difference in usage between Natural Gas/Fuel Oil and the Electric Grid. We are able to present the user with an energy efficiency analysis to help them determine if TCNJ is utilizing the energy effectively in terms of costs compared to how much of it we use and we present the fluctuation of energy usage by the season. This allows the user to see both the energy efficiency and energy reliability of the energy sources we use at TCNJ
 
 Want more information? No worries!
 
