@@ -6,14 +6,14 @@ Want more information? No worries!
 
 We have some pretty cool things.
 
-## 2a Deliverables
+## Stage 2a Deliverables
 * [Project Proposal](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/2a/Project%20Pitch%20Presentation.pdf)
 * [Original Project Presentation](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/2a/Project%20Pitch%20Presentation.pdf)
 
-## 2b Deliverables
+## Stage 2b Deliverables
 * [Final Project Proposal](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/2b/FinalProjectSpecPitch.pdf)
 
-## 3 Deliverables
+## Stage 3 Deliverables
 * [Database ER Diagram](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/databasediagram.png)
 * [Database Schema](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/databaseschema.png)
 * [Midterm Project Report](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/3/Midterm%20Project%20Report.pdf)
@@ -22,7 +22,7 @@ We have some pretty cool things.
 *   **Initial database size (approximate number of records):** 1,430 rows if allow for just monthly comparisons, 4.3 million rows if we allow for 15-minute interval comparisons
 *   **Types and average number of searches:** Select operations with join operations to combine ENERGY_SOURCE with the energy types. 2-4 searches per user is estimated
 
-## 4 Deliverables
+## Stage 4 Deliverables
 * [Step 1a: Updated Database ER Diagram](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/ER%20Diagram.png)
 * [Step 1b: Updated Database Schema](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/Relation%20Schema.png)
 * [Step 2: BCNF Tables](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/BCNF%20Tables.png)
@@ -30,11 +30,11 @@ We have some pretty cool things.
 * [Step 3: Views for Database](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/Step%203-VirtualTables.pdf)
 * [Step 4: Complete list of SQL Queries](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/4/Step4-SQL_Queries.pdf)
 
-## 5a Deliverables
+## Stage 5a Deliverables
 * [SQL DDL Commands](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/DDL-Commands)
 * [Scripts](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/Scripts)
 * [CSV Data Files](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/CSV-Files)
 * [SQL DML Commands](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/DML-Commands)
 
-## 5b Deliverables
+## Stage 5b Deliverables
 * [Pending...]
