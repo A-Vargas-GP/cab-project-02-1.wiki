@@ -37,4 +37,10 @@ We have some pretty cool things.
 * [SQL DML Commands](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/DML-Commands)
 
 ## Stage 5b Deliverables
-* [Pending...]
+* [Application for Queries](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/src)
+
+## Stage 6 Deliverables
+* [Presentation for Demo](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/6/315%20CAB%20Stage%206%20Presentation.pdf)
+
+## Stage 7 Deliverables
+* (Pending...)
