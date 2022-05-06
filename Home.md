@@ -43,4 +43,5 @@ We have some pretty cool things.
 * [Presentation for Demo](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/6/315%20CAB%20Stage%206%20Presentation.pdf)
 
 ## Stage 7 Deliverables
-* (Pending...)
+* [Presentation Slides](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/7/315%20CAB%20Final%20Presentation.pdf)
+* [Final Report](https://github.com/TCNJ-degoodj/cab-project-02-1/blob/main/doc/7/Stage%20VII%20-%20Transition_%20Final%20Report.pdf)
