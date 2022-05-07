@@ -33,7 +33,7 @@ We have some pretty cool things.
 ## Stage 5a Deliverables
 * [SQL DDL Commands](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/DDL-Commands)
 * [Scripts](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/Scripts)
-* [CSV Data Files]
+* CSV Data Files - Unavailable in this repo
 * [SQL DML Commands](https://github.com/TCNJ-degoodj/cab-project-02-1/tree/main/doc/5a/DML-Commands)
 
 ## Stage 5b Deliverables
